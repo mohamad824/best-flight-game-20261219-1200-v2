@@ -1,0 +1,2 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#1a0f2e;height:100%;overflow:hidden}
+canvas{display:block;width:100vw;height:100vh;object-fit:contain;background:#87ceeb}
